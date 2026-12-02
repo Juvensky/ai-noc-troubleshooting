@@ -44,7 +44,6 @@ An AI chat assistant for network operations (NOC) troubleshooting. Describe a ne
 ├── src/
 │   ├── index.ts        # Worker entry point and ChatSession Durable Object
 │   └── types.ts        # TypeScript type definitions
-├── test/               # Test files
 ├── wrangler.jsonc      # Worker, AI, and Durable Object configuration
 ├── tsconfig.json       # TypeScript configuration
 └── README.md           # This documentation
