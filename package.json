@@ -1,6 +1,6 @@
 {
 	"name": "ai-noc-troubleshooting",
-	"description": "A simple chat application powered by Cloudflare Workers AI",
+	"description": "AI chat assistant for network/NOC troubleshooting on Cloudflare Workers AI and Durable Objects",
 	"cloudflare": {
 		"label": "LLM Chat App",
 		"products": [
